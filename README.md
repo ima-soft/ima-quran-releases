@@ -87,7 +87,15 @@ chmod +x IMA-Quran-1.0.0-x86_64.AppImage && ./IMA-Quran-1.0.0-x86_64.AppImage
 
 <div dir="rtl">
 
-إن ظهر خطأ FUSE مع AppImage فأضف `--appimage-extract-and-run`.
+إن ظهر خطأ FUSE مع AppImage فشغّله هكذا:
+
+</div>
+
+```bash
+./IMA-Quran-1.0.0-x86_64.AppImage --appimage-extract-and-run
+```
+
+<div dir="rtl">
 
 **التحقق من سلامة الملف:** بصمات SHA256 في ملف `SHA256SUMS.txt` المرفق مع الإصدار.
 

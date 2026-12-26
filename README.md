@@ -1,104 +1,60 @@
-<div dir="rtl">
-
 # المصحف الشريف — IMA Quran
 
-مصحف إلكتروني مجاني للحاسوب، يُوزَّع ابتغاء وجه الله، ويعمل دون اتصال بالإنترنت.
+مصحف إلكتروني مجاني للحاسوب والأندرويد، يُوزَّع مجاناً ابتغاء وجه الله، يعمل دون اتصال بالإنترنت.
 
-*A free offline Quran reader for Windows and Linux.*
-
-</div>
-
-![المصحف](screenshots/01-mushaf.png)
-
-<table>
-<tr>
-<td width="50%"><img src="screenshots/02-ornate.png" alt="الفاتحة وأول البقرة"></td>
-<td width="50%"><img src="screenshots/03-tafsir.png" alt="التفسير"></td>
-</tr>
-<tr>
-<td><img src="screenshots/10-ashr.png" alt="القراءات العشر"></td>
-<td><img src="screenshots/09-warsh.png" alt="رواية ورش"></td>
-</tr>
-<tr>
-<td colspan="2" align="center"><img src="screenshots/06-asbab.png" alt="أسباب النزول" width="50%"></td>
-</tr>
-</table>
-
-<details>
-<summary><b>صور أخرى / More screenshots</b></summary>
-<br>
-<table>
-<tr><td width="50%"><img src="screenshots/04-surahs.png" alt="فهرس السور"></td><td width="50%"><img src="screenshots/05-big.png" alt="الخط الكبير"></td></tr>
-<tr><td><img src="screenshots/07-nasikh.png" alt="الناسخ والمنسوخ"></td><td><img src="screenshots/08-search.png" alt="البحث"></td></tr>
-<tr><td><img src="screenshots/11-info.png" alt="معلومات المصحف"></td><td><img src="screenshots/12-surah-names.png" alt="أسماء السور"></td></tr>
-<tr><td><img src="screenshots/13-tajweed.png" alt="متون التجويد"></td><td></td></tr>
-</table>
-</details>
-
-<div dir="rtl">
-
-## المميزات
-
-- المصحف برواية **حفص عن عاصم** و**ورش عن نافع**، بخطوط مجمع الملك فهد لطباعة المصحف الشريف، دون أي تعديل.
-- **مصحف القراءات العشر**: إعداد الشيخ أبو العلا محمد أبو العلا، يُعرض بإذنه كما أعدّه دون تعديل.
-- تفاسير، وأسباب النزول، والناسخ والمنسوخ.
-- بحث، وعلامات، ونسخ الآيات.
-- متون التجويد، وأسانيد القراء العشرة.
-- واجهة بالعربية والإنجليزية والتركية.
-- الخطوط مضمّنة، فلا يحتاج إلى خطوط عربية في النظام.
+- المصحف برواية **حفص عن عاصم** و**ورش عن نافع**، بخطوط مجمع الملك فهد لطباعة المصحف الشريف، كما صدر دون أي تعديل.
+- تفاسير وأسباب نزول وناسخ ومنسوخ، وبحث، وعلامات، وواجهة بالعربية والإنجليزية والتركية.
+- حصن المسلم، ووضع الحفظ، والختمة والورد اليومي.
+- الخطوط كلها مضمّنة في البرنامج، فلا يحتاج إلى خطوط عربية في النظام.
 
 ## التنزيل
 
-| نظامك | الملف |
+ملفات الحاسوب في [أحدث إصدار](https://github.com/ima-soft/ima-quran-releases/releases/latest).
+
+## ما جُرّب (في الإصدار 1.0.0)
+
+| النظام | الصيغ المجرَّبة |
 |---|---|
-| ويندوز 10 و11 (مثبّت) | [IMA-Quran-Setup-1.0.0.exe](https://github.com/ima-soft/ima-quran-releases/releases/latest/download/IMA-Quran-Setup-1.0.0.exe) |
-| ويندوز (محمولة بلا تثبيت) | [IMA-Quran-Portable-1.0.0.zip](https://github.com/ima-soft/ima-quran-releases/releases/latest/download/IMA-Quran-Portable-1.0.0.zip) |
-| ديبيان، أوبونتو، مينت | [ima-quran_1.0.0_amd64.deb](https://github.com/ima-soft/ima-quran-releases/releases/latest/download/ima-quran_1.0.0_amd64.deb) |
-| فيدورا، ريد هات، أوبن سوزي | [ima-quran-1.0.0-1.x86_64.rpm](https://github.com/ima-soft/ima-quran-releases/releases/latest/download/ima-quran-1.0.0-1.x86_64.rpm) |
-| أي توزيعة لينكس | [IMA-Quran-1.0.0-x86_64.AppImage](https://github.com/ima-soft/ima-quran-releases/releases/latest/download/IMA-Quran-1.0.0-x86_64.AppImage) |
+| ويندوز 11 | المثبّت، والنسخة المحمولة |
+| أوبونتو 24 | deb، وAppImage |
+| فيدورا 45 | rpm، وAppImage |
 
-## المتطلبات
+بقية الأنظمة المذكورة أدناه متوقَّع أن تعمل، ولم تُجرَّب بعد.
 
-- جهاز 64 بت: ويندوز 10 أو 11، أو لينكس بسطح مكتب (GTK 3).
-- الحجم نحو 550 ميغابايت للملف.
-- لا يحتاج تثبيت جافا، فهي مضمّنة.
+## أندرويد (7 فأحدث)
 
-جُرّب على: ويندوز 11، وأوبونتو 24، وفيدورا 45.
+نزّل `IMA-Quran-1.1.0.apk` من [إصدار الأندرويد](https://github.com/ima-soft/ima-quran-releases/releases/tag/android-v1.1.0)، ثم افتحه واسمح بالتثبيت من هذا المصدر إن طُلب منك.
 
-## التثبيت
+## ويندوز (64 بت: ويندوز 10 و11)
 
-- **ويندوز (المثبّت):** شغّله واتبع المعالج. إن ظهرت «ويندوز حمى جهازك» فاختر «مزيد من المعلومات» ثم «تشغيل على أي حال»، لأن المثبّت غير موقّع رقمياً.
-- **ويندوز (المحمولة):** فُكّ الضغط وشغّل `IMA-Quran.vbs`.
-- **لينكس:** نفّذ الأمر المناسب من المجلد الذي فيه الملف:
+| الملف | الاستعمال |
+|---|---|
+| `IMA-Quran-Setup-1.1.0.exe` | مثبّت: شغّله واتبع المعالج (عربي/إنجليزي/تركي) |
+| `IMA-Quran-Portable-1.1.0.zip` | نسخة محمولة بلا تثبيت: فُكّ الضغط وشغّل `IMA-Quran.vbs` |
 
-</div>
+إن ظهرت شاشة «ويندوز حمى جهازك» فاختر «مزيد من المعلومات» ثم «تشغيل على أي حال»، لأن المثبّت غير موقّع رقمياً.
 
-```bash
-sudo apt install ./ima-quran_1.0.0_amd64.deb
-```
+## التنزيل والتثبيت (لينكس 64 بت)
 
-```bash
-sudo dnf install ./ima-quran-1.0.0-1.x86_64.rpm
-```
+| نظامك | الملف | طريقة التثبيت |
+|---|---|---|
+| ديبيان، أوبونتو، مينت وما شابهها | `ima-quran_1.1.0_amd64.deb` | `sudo apt install ./ima-quran_1.1.0_amd64.deb` |
+| فيدورا، ريد هات، أوبن سوزي | `ima-quran-1.1.0-1.x86_64.rpm` | `sudo dnf install ./ima-quran-1.1.0-1.x86_64.rpm` |
+| أي توزيعة (بلا تثبيت) | `IMA-Quran-1.1.0-x86_64.AppImage` | `chmod +x IMA-Quran-1.1.0-x86_64.AppImage` ثم شغّله بنقرتين أو من الطرفية |
 
-```bash
-chmod +x IMA-Quran-1.0.0-x86_64.AppImage && ./IMA-Quran-1.0.0-x86_64.AppImage
-```
+نفّذ أمر التثبيت من داخل المجلد الذي فيه الملف.
 
-<div dir="rtl">
+بعد التثبيت (deb أو rpm) يظهر البرنامج في قائمة التطبيقات باسم «IMA-Quran».
 
-إن ظهر خطأ FUSE مع AppImage فشغّله هكذا:
+## ملاحظات
 
-</div>
+- **AppImage:** إن لم يعمل وظهر خطأ عن FUSE فشغّله هكذا: `./IMA-Quran-1.1.0-x86_64.AppImage --appimage-extract-and-run`
+- **أيقونة AppImage:** لا ينشئ اختصاراً في النظام، فقد تظهر له أيقونة عامة في شريط المهام.
+- **المتطلبات:** سطح مكتب لينكس عادي (GTK 3). بيئة جافا وJavaFX مضمّنة داخل الحزمة، ولا تحتاج تثبيتهما.
+- **الحجم:** نحو 550 ميغابايت لأن فيه قاعدة المصحف والتفاسير والخطوط والصور.
+- **بياناتك** (العلامات والإعدادات) تُحفظ في المجلد `~/.ima-quran` ولا تُحذف بحذف البرنامج.
+- **التحقق:** ملف `SHA256SUMS.txt` فيه بصمة كل ملف: `sha256sum -c SHA256SUMS.txt` (لينكس)، أو `certutil -hashfile <الملف> SHA256` (ويندوز)
 
-```bash
-./IMA-Quran-1.0.0-x86_64.AppImage --appimage-extract-and-run
-```
+## التواصل
 
-<div dir="rtl">
-
-**التحقق من سلامة الملف:** بصمات SHA256 في ملف `SHA256SUMS.txt` المرفق مع الإصدار.
-
-**للاقتراحات وتصحيح الأخطاء:** نافذة «مساعدة ← حول» داخل البرنامج.
-
-</div>
+للاقتراحات وتصحيح الأخطاء: نافذة «مساعدة ← حول» داخل البرنامج.
